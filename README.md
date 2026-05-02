@@ -906,8 +906,8 @@ Currently, there are **75 protocols** with a total of 400 resources.
 - [ctmodbus](https://github.com/ControlThings-io/ctmodbus) - A tool to interact with the Modbus protocol
 - [Malmod](https://github.com/mliras/malmod) - Scripts to attack Modicon M340 via UMAS
 - [mbtget](https://github.com/sourceperl/mbtget) - A simple Modbus/TCP client in Perl
-- [PyModbus](https://github.com/pymodbus-dev/pymodbus) - A full modbus protocol written in python
 - [MODPACKQT](https://modpackqt.com) - A cross-platform Modbus master/slave simulator designed for industrial automation and protocol testing
+- [PyModbus](https://github.com/pymodbus-dev/pymodbus) - A full modbus protocol written in python
 
 
 ## MQTT
